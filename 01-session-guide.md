@@ -28,7 +28,7 @@ git config --global user.email "your.student.email@student.leedsbeckett.ac.uk"
 ```
 
 ### 2.2 Create Your Private Portfolio from the Template
-1. Open the template repository: **[Sudan23/focp-portfolio](https://github.com/Sudan23/focp-portfolio)** (or use your GitHub Classroom link on MyBeckett if provided).
+1. Open the template repository: **[The-British-College-Nepal/focp-portfolio](https://github.com/The-British-College-Nepal/focp-portfolio)** (or use your GitHub Classroom link on MyBeckett if provided).
 2. Click **Use this template** → **Create a new repository**.
 3. Name it `focp-portfolio-<your-student-id>` (e.g., `focp-portfolio-c1234567`).
 4. Set visibility to **Private** and click **Create repository**.

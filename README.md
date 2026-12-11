@@ -29,5 +29,5 @@ Welcome! This 30-minute hands-on session teaches you how to manage your **Comput
 
 ## Quick Links
 
-- **Portfolio Template Repository:** [Sudan23/focp-portfolio](https://github.com/Sudan23/focp-portfolio)
+- **Portfolio Template Repository:** [The-British-College-Nepal/focp-portfolio](https://github.com/The-British-College-Nepal/focp-portfolio)
 - **GitHub Skills Platform:** [skills.github.com](https://skills.github.com)
