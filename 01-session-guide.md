@@ -53,16 +53,25 @@ git status
 # 2. Stage your changes
 git add .
 
-# 3. Commit with a clear, imperative message
-git commit -m "Complete week 3 hello world notebook"
+# 3. Commit with a semantic commit message
+git commit -m "feat(week-03): complete hello world notebook"
 
 # 4. Push to GitHub
 git push
 ```
 
-### Writing Good Commit Messages
-- **Good:** `Add week 4 loop exercises`, `Implement menu function in project/main.py`, `Update logbook for week 4`
-- **Avoid:** `stuff`, `asdf`, `update`, `final final v2`
+### Use Semantic Commit Messages
+Semantic commits follow the format `<type>(<scope>): <short description>`, making your commit history easy for markers (and future employers) to read:
+
+| Prefix | When to Use | Example |
+| :--- | :--- | :--- |
+| `feat:` | New weekly task, notebook, or project feature | `feat(week-04): add loop exercises` |
+| `docs:` | Updating `README.md`, `log/logbook.md`, or comments | `docs(log): add week 4 reflection` |
+| `fix:` | Fixing a bug in code or a notebook | `fix(project): handle empty user input` |
+| `refactor:` | Improving variable names, functions, or code style | `refactor(project): extract menu helper` |
+| `chore:` | Repo setup, `.gitignore`, or housekeeping | `chore: add Python gitignore` |
+
+- **Avoid vague messages:** `stuff`, `asdf`, `update`, `final final v2`.
 
 ---
 
@@ -77,7 +86,7 @@ git switch -c feature/update-readme
 
 # Make your edits to README.md or log/logbook.md, then stage & commit:
 git add README.md
-git commit -m "Update student details in README"
+git commit -m "docs(readme): add student details and portfolio summary"
 
 # Switch back to main and merge your branch
 git switch main
@@ -102,12 +111,11 @@ Before the deadline (**11:00 AM, Monday 7th December 2026**):
 1. Check all root folders are still named `notebooks/`, `project/`, `log/`, and `README.md`.
 2. Ensure `README.md` and `log/logbook.md` are complete and proofread.
 3. Test your Python code in `project/` so it runs cleanly without errors.
-4. Make your final commit and push:
+4. Make your final commit using the **standard University guideline** message `"Final Commit"` and push:
    ```bash
    git add .
    git commit -m "Final Commit"
    git push
    ```
-   *(Note: Page 2 of the assignment brief says `"Final Commit"` and Page 3 says `"Last Commit"` — check MyBeckett for any module announcement confirming which wording to use.)*
 5. Open your **private** GitHub repository in a browser and verify all files are visible on `main`.
 6. Complete the **blank submission** on **MyBeckett** — without this, your submission is incomplete.

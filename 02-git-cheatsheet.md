@@ -16,7 +16,7 @@ git clone <repository-url>      # Download a repo from GitHub
 git status                      # See modified and untracked files
 git add <file>                  # Stage one specific file
 git add .                       # Stage all changed files
-git commit -m "Short message"   # Save a snapshot locally
+git commit -m "feat: short message"   # Save a snapshot locally (use feat/docs/fix/refactor/chore)
 git push                        # Upload commits to GitHub
 git pull                        # Download latest commits from GitHub
 ```

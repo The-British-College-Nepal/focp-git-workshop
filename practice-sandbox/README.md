@@ -12,10 +12,10 @@ Use this folder during the 30-minute session to safely practice **branching**, *
    - [ ] Created a new branch
    - [ ] Edited `hello.py`
    - [ ] Committed changes with a clear message
-3. Stage and commit your work:
+3. Stage and commit your work using a semantic commit:
    ```bash
    git add practice-sandbox/
-   git commit -m "Complete Git sandbox exercise"
+   git commit -m "feat(sandbox): complete Git sandbox exercise"
    ```
 4. Switch back to `main` and merge:
    ```bash
