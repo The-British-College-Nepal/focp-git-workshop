@@ -3,7 +3,7 @@
 ## One-Time Setup
 ```bash
 git config --global user.name "Your Name"
-git config --global user.email "your.email@student.leedsbeckett.ac.uk"
+git config --global user.email "your.email@tbc.edu.np"
 ```
 
 ## Starting a Repository

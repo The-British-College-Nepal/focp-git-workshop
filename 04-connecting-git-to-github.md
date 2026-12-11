@@ -35,7 +35,7 @@ If you already see `id_ed25519.pub` (or `id_rsa.pub`), you can skip to **Step 4*
 Run the following command using your **GitHub / University email**:
 
 ```bash
-ssh-keygen -t ed25519 -C "your.email@student.leedsbeckett.ac.uk"
+ssh-keygen -t ed25519 -C "your.email@tbc.edu.np"
 ```
 
 1. When prompted `Enter file in which to save the key`, press **Enter** to accept the default (`~/.ssh/id_ed25519`).

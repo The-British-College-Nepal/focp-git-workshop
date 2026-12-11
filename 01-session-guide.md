@@ -24,7 +24,7 @@ Follow these five parts during the 30-minute practical session.
 ### 2.1 Configure Git (first time on a computer)
 ```bash
 git config --global user.name "Your Full Name"
-git config --global user.email "your.student.email@student.leedsbeckett.ac.uk"
+git config --global user.email "your.email@tbc.edu.np"
 ```
 
 ### 2.2 Create Your Private Portfolio from the Template
