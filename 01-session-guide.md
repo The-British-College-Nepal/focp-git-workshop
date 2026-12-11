@@ -33,9 +33,12 @@ git config --global user.email "your.student.email@student.leedsbeckett.ac.uk"
 3. Name it `focp-portfolio-<your-student-id>` (e.g., `focp-portfolio-c1234567`).
 4. Set visibility to **Private** and click **Create repository**.
 
-### 2.3 Clone to Your Machine
+### 2.3 Link Your Machine to GitHub & Clone
+Before cloning a private repository, link your machine to GitHub (SSH keys recommended). See the full step-by-step guide: **[Connecting Git to GitHub](04-connecting-git-to-github.md)**.
+
+Clone using the **SSH** URL:
 ```bash
-git clone https://github.com/<your-username>/focp-portfolio-<your-student-id>.git
+git clone git@github.com:<your-username>/focp-portfolio-<your-student-id>.git
 cd focp-portfolio-<your-student-id>
 ```
 Verify you see `README.md`, `notebooks/`, `project/`, and `log/`.

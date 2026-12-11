@@ -23,6 +23,7 @@ Welcome! This 30-minute hands-on session teaches you how to manage your **Comput
 - [`01-session-guide.md`](01-session-guide.md) — Step-by-step 30-minute walkthrough
 - [`02-git-cheatsheet.md`](02-git-cheatsheet.md) — Quick-reference Git commands for everyday use
 - [`03-github-skills-courses.md`](03-github-skills-courses.md) — Self-paced courses on **[skills.github.com](https://skills.github.com)** (Git, branches, pull requests, Markdown/README)
+- [`04-connecting-git-to-github.md`](04-connecting-git-to-github.md) — How to link your machine to GitHub (SSH keys, `gh` CLI, and HTTPS tokens)
 - [`practice-sandbox/`](practice-sandbox/README.md) — Safe practice folder for trying branches and commits during the session
 
 ---
